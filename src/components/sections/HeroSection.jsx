@@ -24,10 +24,13 @@ export default function HeroSection() {
             className="relative min-h-screen flex items-center overflow-hidden pt-12 lg:pt-16 grid-bg grid-bg-hero"
             ref={ref}
         >
-            {/* Professional Background Gradient Overlays */}
+            {/* Professional Background Gradient Overlays - Optimized for Mobile Performance */}
             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[var(--color-bg-primary)]/40 to-[var(--color-bg-primary)]" />
-            <div className="absolute top-[0%] left-[-10%] w-[50%] aspect-square bg-purple-600/10 rounded-full blur-[140px] pointer-events-none" />
-            <div className="absolute bottom-[10%] -right-[10%] w-[40%] aspect-square bg-indigo-600/10 rounded-full blur-[120px] pointer-events-none" />
+            <div className="hidden lg:block absolute top-[0%] left-[-10%] w-[50%] aspect-square bg-purple-600/10 rounded-full blur-[140px] pointer-events-none" />
+            <div className="hidden lg:block absolute bottom-[10%] -right-[10%] w-[40%] aspect-square bg-indigo-600/10 rounded-full blur-[120px] pointer-events-none" />
+
+            {/* Minimal Mobile Glows */}
+            <div className="lg:hidden absolute top-[10%] left-[-20%] w-[80%] aspect-square bg-purple-600/5 rounded-full blur-[80px] pointer-events-none" />
 
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-8">
                 <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
@@ -96,8 +99,8 @@ export default function HeroSection() {
                         className={`${isInView ? "animate-slide-in-right" : "opacity-0"
                             } relative flex items-center justify-center`}
                     >
-                        {/* Decorative Radial Radiance */}
-                        <div className="absolute w-[90%] aspect-square rounded-full bg-gradient-to-br from-purple-600/20 via-transparent to-yellow-500/10 blur-[80px]" />
+                        {/* Decorative Radial Radiance - Optimized blur for mobile */}
+                        <div className="absolute w-[90%] aspect-square rounded-full bg-gradient-to-br from-purple-600/20 via-transparent to-yellow-500/10 blur-[40px] lg:blur-[80px]" />
 
                         <div className="relative group w-full flex justify-center">
                             {/* Main Ludo Asset - Decreased Size and Padding */}
